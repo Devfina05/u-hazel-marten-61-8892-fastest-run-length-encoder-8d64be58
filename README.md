@@ -51,6 +51,9 @@ python3 test_rle.py
 inputs, returning letters, run lengths around every digit boundary
 (9/10, 99/100, 255/256, 999/1000, 65535/65536, up to 900,000), both
 encoder paths, and seeded random lines against a naive oracle.
+Re-verified before submission on 2026-12-20: `python3 test_rle.py`
+prints `all tests passed`, and the public examples reproduce
+`a3b2c1`, `a1b1c1d1` and `z10` end to end.
 
 ---
 
